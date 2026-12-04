@@ -4303,8 +4303,8 @@
       "B": "如果故障定期出现，进行系统测试。",
       "C": "如果故障随机出现，进行操作测试。"
     },
-    "answer": "A",
-    "explanation": "【译文】如果故障经常出现，就进行一次系统测试。【词汇】regularly=经常地、有规律地（此处指故障反复出现，而非严格\"定期\"），failure=故障，system test=系统测试，occur=出现、发生。【解析】A正确：\"频繁出现\"准确传达regularly在故障语境下\"反复出现\"的含义，system test译为\"系统测试\"。B把regularly译为\"定期\"，隐含\"按固定周期\"，对随机故障而言语义过窄且不符合故障发生规律。C两处错误：把regularly反译为\"随机\"（random，方向相反），又把system test改译为\"操作测试\"（operational test），术语错误。",
+    "answer": "B",
+    "explanation": "【译文】如果故障定期出现，就进行一次系统测试。【词汇】regularly=定期地、有规律地（STE规范核准含义\"in a regular manner\"，指按规律出现，区别于frequently\"频繁\"），failure=故障，system test=系统测试，occur=出现、发生。【解析】B正确：regularly在STE受控词义中指\"有规律地/定期地\"，system test译为\"系统测试\"。A把regularly混同为frequently（频繁）——频繁不等于有规律：一天坏5次是频繁但无规律，每600飞行小时坏一次是有规律但不频繁，二者是不同考点。C两处错误：把regularly反译为\"随机\"（randomly），又把system test改译为\"操作测试\"（operational test），术语错误。",
     "type": "翻译选择题"
   },
   {
